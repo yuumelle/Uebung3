@@ -4,7 +4,7 @@ public class H1_main {
 
 	public static void main(String[] args) {
 		// TODO Auto-generated method stub
-		double guthaben = -100;
+		double guthaben = 100;
 		double monEingang = 200;
 		int rating = -2;
 		boolean warnhinweis = true;
@@ -28,15 +28,14 @@ public class H1_main {
 			rating += 2;
 		}
 
-
-		// else {//Ist der Wert von guthaben echt kleiner als 0
+		else { //Ist der Wert von guthaben echt kleiner als 0
 		if (monEingang >= guthaben) { //, und der Wert von monEIngang im Betrag größer als oder gleich dem Betrag es Wertes von guthaben, so wird auf den Startwert von rating der Wert 1 addiert
 		rating++;
 		} else { // der Wert von monEingang im Betrag kleiner als der Wert von guthaben im Betrag und der WErt von rating ist negativ, dann wird warnhinweis auf true gesetzt, ansonsten auf false
 		rating --;
 		} 
 
-		
+	}
 		
 		
 		if (guthaben < 0 && monEingang < guthaben && rating < 0) {
